@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: magic_wand
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/magic_wand
+    username: postgres
+    password: admin
+
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
